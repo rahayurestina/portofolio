@@ -1,0 +1,448 @@
+/* PENGATURAN DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --krem: #fff8fa;
+    --lilac: #fff0f5;
+    --plum: #5c3347;
+    --mawar: #d47799;
+    --mawar-tua: #ae5277;
+    --teks: #59434d;
+    --garis: #f2d6e1;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: var(--krem);
+    color: var(--teks);
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--plum);
+}
+
+a:focus-visible, .sosmed a:focus-visible {
+    outline: 3px solid var(--mawar);
+    outline-offset: 3px;
+}
+
+/* HEADER DAN MENU */
+header {
+    position: sticky;
+    top: 12px;
+    z-index: 10;
+    margin: 12px 5% 0;
+    padding: 12px 24px;
+    background-color: white;
+    border: 1px solid var(--garis);
+    border-radius: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: bold;
+    color: var(--plum);
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--mawar);
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--teks);
+    font-size: 14px;
+    padding: 7px 14px;
+    border-radius: 30px;
+    margin-left: 4px;
+}
+
+nav a:hover {
+    background-color: var(--lilac);
+    color: var(--plum);
+}
+
+/* HOME */
+.home {
+    padding: 70px 10% 60px;
+    display: flex;
+    align-items: center;
+    gap: 55px;
+}
+
+.foto img {
+    width: 270px;
+    height: 340px;
+    object-fit: cover;
+    display: block;
+    border-radius: 135px 135px 24px 24px;
+    background-color: var(--lilac);
+    border: 6px solid white;
+    outline: 2px solid var(--mawar);
+}
+
+.intro {
+    max-width: 560px;
+}
+
+.sapa {
+    color: var(--mawar-tua);
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+h1 {
+    font-size: 44px;
+    line-height: 1.2;
+}
+
+.intro h3 {
+    font-size: 18px;
+    font-style: italic;
+    font-weight: normal;
+    margin: 10px 0 16px;
+}
+
+.intro p {
+    font-size: 15px;
+}
+
+.aksi {
+    margin-top: 24px;
+}
+
+/* TOMBOL LINK */
+.tombol {
+    display: inline-block;
+    background-color: var(--mawar);
+    color: white;
+    border: 2px solid var(--mawar);
+    padding: 10px 24px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 4px 8px 4px 0;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.tombol:hover {
+    background-color: var(--mawar-tua);
+    border-color: var(--mawar-tua);
+}
+
+.tombol-garis {
+    background-color: transparent;
+    color: var(--mawar-tua);
+}
+
+.tombol-garis:hover {
+    background-color: var(--mawar);
+    color: white;
+}
+
+/* INFORMASI SINGKAT */
+.informasi {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    padding: 0 8% 20px;
+}
+
+.informasi div {
+    background-color: white;
+    border: 1px solid var(--garis);
+    border-radius: 14px;
+    padding: 10px 20px;
+    font-size: 14px;
+}
+
+.informasi strong {
+    color: var(--mawar-tua);
+    margin-right: 6px;
+}
+
+/* BAGIAN UMUM */
+.bagian {
+    padding: 70px 10%;
+}
+
+.bagian h2 {
+    font-size: 32px;
+}
+
+.sub {
+    font-size: 15px;
+    margin: 4px 0 32px;
+}
+
+.lilac {
+    background-color: var(--lilac);
+}
+
+/* GARIS WAKTU PENDIDIKAN */
+.garis-waktu {
+    list-style: none;
+    max-width: 700px;
+    border-left: 3px solid var(--mawar);
+    padding-left: 28px;
+}
+
+.garis-waktu li {
+    position: relative;
+    margin-bottom: 26px;
+}
+
+.garis-waktu li::before {
+    content: "";
+    position: absolute;
+    left: -38px;
+    top: 6px;
+    width: 15px;
+    height: 15px;
+    background-color: var(--krem);
+    border: 3px solid var(--mawar);
+    border-radius: 50%;
+}
+
+.tahun {
+    font-size: 13px;
+    font-weight: bold;
+    color: var(--mawar-tua);
+}
+
+.garis-waktu h3 {
+    font-size: 20px;
+}
+
+.garis-waktu p {
+    font-size: 14px;
+}
+
+/* JADWAL KULIAH */
+.jadwal {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 16px;
+}
+
+.hari {
+    background-color: white;
+    border-radius: 16px;
+    border-top: 5px solid var(--mawar);
+    padding: 18px 20px;
+}
+
+.hari h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.hari ul {
+    list-style: none;
+}
+
+.hari li {
+    font-size: 14px;
+    padding: 7px 0;
+    border-bottom: 1px dashed var(--garis);
+}
+
+.hari li:last-child {
+    border-bottom: none;
+}
+
+.hari em {
+    display: block;
+    font-size: 12px;
+    color: var(--mawar-tua);
+}
+
+.hari.kosong {
+    border-top-color: var(--garis);
+    color: #9b8793;
+}
+
+/* AKTIVITAS */
+.daftar {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+}
+
+.kartu {
+    background-color: white;
+    border: 1px solid var(--garis);
+    border-left: 6px solid var(--mawar);
+    border-radius: 6px 16px 16px 6px;
+    padding: 20px 22px;
+}
+
+.kartu h3 {
+    font-size: 18px;
+    margin-bottom: 6px;
+}
+
+.kartu p {
+    font-size: 14px;
+}
+
+/* SKILL */
+.chip {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.chip li {
+    background-color: white;
+    color: var(--plum);
+    border: 2px solid var(--mawar);
+    border-radius: 30px;
+    padding: 8px 22px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background-color: var(--mawar);
+    color: white;
+    text-align: center;
+    padding: 40px 15px;
+}
+
+footer .kecil {
+    font-size: 13px;
+    margin-bottom: 14px;
+}
+
+footer .tombol-garis {
+    color: white;
+    border-color: white;
+}
+
+footer .tombol-garis:hover {
+    background-color: white;
+    color: var(--mawar-tua);
+}
+
+/* LINK SOSIAL MEDIA */
+.sosmed {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.sosmed a {
+    color: var(--mawar-tua);
+    background-color: white;
+    border: 1px solid var(--garis);
+    border-radius: 30px;
+    padding: 6px 18px;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.sosmed a:hover {
+    background-color: var(--mawar);
+    border-color: var(--mawar);
+    color: white;
+}
+
+.sosmed-footer {
+    justify-content: center;
+    margin: 0 0 18px;
+}
+
+.sosmed-footer a:hover {
+    background-color: var(--krem);
+    color: var(--mawar-tua);
+}
+
+/* LINK SERTIFIKAT */
+.link-sertifikat {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 13px;
+    font-weight: bold;
+    color: var(--mawar-tua);
+}
+
+.link-sertifikat:hover {
+    color: var(--mawar);
+}
+
+/* TAMPILAN HP */
+@media screen and (max-width: 760px) {
+    header {
+        flex-direction: column;
+        gap: 6px;
+        border-radius: 24px;
+        position: static;
+        margin-top: 12px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 2px;
+    }
+
+    .home {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 7%;
+    }
+
+    .foto img {
+        width: 220px;
+        height: 280px;
+        border-radius: 110px 110px 20px 20px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .sosmed {
+        justify-content: center;
+    }
+
+    .bagian {
+        padding: 50px 7%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .tombol {
+        transition: none;
+    }
+}
